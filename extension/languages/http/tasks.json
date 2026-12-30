@@ -1,0 +1,11 @@
+[
+  {
+    "label": "▶ Run: $ZED_CUSTOM_url",
+    "command": "http-lsp",
+    "args": ["run", "$ZED_FILE", "$ZED_ROW"],
+    "tags": ["http-request"],
+    "reveal": "always",
+    "show_summary": false,
+    "show_command": false
+  }
+]

@@ -1,0 +1,8 @@
+target/
+
+# Produced by Zed when the extension is installed as a dev extension
+/extension/extension.wasm
+/extension/grammars/
+
+# Local environment files
+.env

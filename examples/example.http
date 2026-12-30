@@ -1,0 +1,15 @@
+@host = https://httpbin.org
+@id = 42
+
+### Get with a variable
+GET {{host}}/get?id={{id}}
+Accept: application/json
+
+### Post JSON
+POST {{host}}/post
+Content-Type: application/json
+
+{
+  "id": {{id}},
+  "name": "example"
+}

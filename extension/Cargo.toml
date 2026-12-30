@@ -1,0 +1,13 @@
+# extension/Cargo.toml
+
+[package]
+name = "http-client-extension"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+zed_extension_api = "0.7"
+serde_json = "1"
