@@ -58,9 +58,11 @@ jobs:
 
       - name: Package (Unix)
         if: runner.os != 'Windows'
+        # The binary must be at the root of the archive: that is where the extension
+        # looks for it. Do not copy it to ./http-lsp, which is the crate directory.
         run: |
-          cp target/${{ matrix.target }}/release/http-lsp http-lsp
-          tar czf ${{ matrix.artifact }} http-lsp
+          tar czf ${{ matrix.artifact }} -C target/${{ matrix.target }}/release http-lsp
+          test "$(tar tzf ${{ matrix.artifact }})" = http-lsp
 
       - name: Package (Windows)
         if: runner.os == 'Windows'

@@ -1,6 +1,6 @@
 id = "http-client"
 name = "HTTP Client"
-version = "0.1.0"
+version = "0.1.1"
 schema_version = 1
 authors = ["Konstantin Grudnitskiy <k.grudnitskiy@yandex.ru>"]
 description = "Syntax highlighting and request runner for .http and .rest files"
